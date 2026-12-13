@@ -34,26 +34,26 @@ The analysis addresses three primary business questions:
 
 ## Data Analysis Methodology
 ### 1. Data Acquisition
-* Imported the CSV dataset into Python using Pandas.
-* Examined dataset dimensions, column structures, and data types.
+- Imported the CSV dataset into Python using Pandas.
+- Examined dataset dimensions, column structures, and data types.
 ### 2. Data Cleaning
-•	Identified missing values and duplicate records.
-•	Removed six columns considered unnecessary for the selected analyses.
-•	Handled missing observations and removed duplicate transactions.
-•	Converted date-related columns into appropriate datetime formats.
-•	Created a cleaned dataset for subsequent analysis.
+- Identified missing values and duplicate records.
+- Removed six columns considered unnecessary for the selected analyses.
+- Handled missing observations and removed duplicate transactions.
+- Converted date-related columns into appropriate datetime formats.
+- Created a cleaned dataset for subsequent analysis.
 ### 3. Data Preparation
-•	Selected relevant variables for each analytical objective.
-•	Applied Pandas groupby(), agg(), and pivot_table() operations.
-•	Reshaped data using melt() where appropriate.
-•	Calculated annual sales, total profits, average discounts, and profit margins.
+- Selected relevant variables for each analytical objective.
+- Applied Pandas groupby(), agg(), and pivot_table() operations.
+- Reshaped data using melt() where appropriate.
+- Calculated annual sales, total profits, average discounts, and profit margins.
 ### 4. Exploratory Data Analysis and Visualization
 The project is organized into five analytical sections:
-•	Section A: Annual Sales Trends Analysis
-•	Section B: Annual Profit Margin Analysis
-•	Section C: Discount Percentage vs. Profit Margin
-•	Section D: Sales Channel Performance
-•	Section E: Annual Sales Trends and Revenue Contribution by Channel
+- Section A: Annual Sales Trends Analysis.
+- Section B: Annual Profit Margin Analysis.
+- Section C: Discount Percentage vs. Profit Margin.
+- Section D: Sales Channel Performance.
+- Section E: Annual Sales Trends and Revenue Contribution by Channel.
 
 Visualizations were developed using Matplotlib and Seaborn to communicate analytical findings.
 
