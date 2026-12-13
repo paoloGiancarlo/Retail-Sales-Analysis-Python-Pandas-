@@ -4,6 +4,8 @@
 ### Date: November 2026
 ### Tools: Python | Pandas | NumPy | Matplotlib | Seaborn | VScode
 ### Focus: Data Cleaning | Exploratory Data Analysis | Data Visualization 
+### Dataset Source: https://www.kaggle.com/datasets/danielsowah123/retail-sales-dataset
+
 ## Project Overview
 This project presents an exploratory data analysis (EDA) of retail sales transactions from 2022 to 2025 using Python and Pandas.
 The primary objective is to transform raw transactional data into meaningful business insights by examining sales performance, profitability, discount strategies, and sales channel contributions.
